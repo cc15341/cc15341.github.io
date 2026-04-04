@@ -1,9 +1,9 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: My Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Creed Cox
+Student, Powder Coating, Sand Blasting
 
 <div id="webaddress">
 <a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
@@ -13,77 +13,46 @@ Physicist, Mathematician, Cambridge professor.
 </div>
 
 
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
-
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+Bachelor of Science in Accounting	Dec. 2026
+Brigham Young University–Idaho	Rexburg, ID
+•	GPA: 4.000	
+•	Area of Interest: Forensic Accounting / Law Enforcement
+•	Scholarships/Awards
+•	Emphasis: Data Science
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+### Experience
 
-- Sizar
+Laborer		June 2018 – Present
+World Domes              	Idaho Falls, ID
+•	Managed the shop and the packing of equipment to be sent to job sites
+•	Assisted the Supervisor in running night crew and meeting quotas
+•	Delivered equipment to different jobsites across the country
+•	Maintained equipment
 
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
-
-
-
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
+Laborer		July 2023 – Present
+Ballistic Sandblasting and Powder Coating	Ucon, ID
+•	Worked long hours to complete jobs in a timely manner
+•	Built relationships of trust with our customers
 
 
-## Publications
+### Volunteer Experience
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+Full-Time Volunteer Representative	April 2021 – March 2023
+The Church of Jesus Christ of Latter-day Saints	Paraguay
+•	Built relationships with people and helped them to set goals and keep commitments
+•	Worked long days 
+•	Planned and Assessed progress
+•	Became fluent in Spanish
 
 
-## Occupation
+## Leadership, Interests, Skills
 
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
+•	Graduated from I-LEAD, a leadership academy hosted by the Idaho State Police
+•	Graduated from Rigby High School with high honors
+•	Hard worker
+•	Microsoft Excel, Word, Power Point, Power BI, Python
 
 
 <!-- ### Footer
